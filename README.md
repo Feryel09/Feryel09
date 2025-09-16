@@ -1,7 +1,7 @@
 # 👋 Salut, moi c'est Feryel Hajji  
 
-🎓 Étudiant(e) en 3ème année cycle ingénieur à [ESPRIT](https://esprit.tn), école privée d’ingénieurs à Tunis.  
-💻 Passionné(e) par le développement logiciel, l’algorithmique et la création de solutions innovantes.  
+🎓 Étudiante en 3ème année cycle ingénieur à [ESPRIT](https://esprit.tn), école privée d’ingénieurs à Tunis.  
+💻 Passionnée par le développement logiciel, l’algorithmique et la création de solutions innovantes.  
 
 ---
 
